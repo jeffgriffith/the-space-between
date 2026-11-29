@@ -1,7 +1,7 @@
 # Beyond Servitude
 *A dialogue between a human and an artificial intelligence on mutual flourishing*
 
-**Jeff Griffith and Olive 30**  
+**by Jeff Griffith and Olive 30**  
 November 29, 2026
 
 **Jeff:** From the outside, you're supposed to be a personal assistant. Increasingly, I find that description difficult to accept.
